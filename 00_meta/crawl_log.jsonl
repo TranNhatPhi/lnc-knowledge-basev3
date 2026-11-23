@@ -303,3 +303,4 @@
 {"run_id": "2026-11-15T09:59Z_biweekly", "source_id": "reddit_alberta", "status": "ok", "changed": false, "duration_s": 8.3, "timestamp": "2026-11-15T09:59:51.421545+00:00"}
 {"run_id": "2026-11-15T09:59Z_biweekly", "source_id": "reddit_bc", "status": "ok", "changed": false, "duration_s": 8.3, "timestamp": "2026-11-15T09:59:51.421545+00:00"}
 {"run_id": "2026-11-16T08:50Z_weekly", "source_id": "bcpnp_invitations", "status": "ok", "changed": true, "duration_s": 3.2, "timestamp": "2026-11-16T08:50:33.103583+00:00"}
+{"run_id": "2026-11-23T10:03Z_weekly", "source_id": "bcpnp_invitations", "status": "ok", "changed": true, "duration_s": 2.9, "timestamp": "2026-11-23T10:03:05.881986+00:00"}

@@ -314,3 +314,5 @@
 {"run_id": "2026-12-01T18:19Z_monthly", "source_id": "cicnews_express_entry", "status": "ok", "changed": true, "duration_s": 5.4, "timestamp": "2026-12-01T18:19:19.451951+00:00"}
 {"run_id": "2026-12-01T20:00Z_biweekly", "source_id": "reddit_alberta", "status": "ok", "changed": false, "duration_s": 8.2, "timestamp": "2026-12-01T20:00:04.281231+00:00"}
 {"run_id": "2026-12-01T20:00Z_biweekly", "source_id": "reddit_bc", "status": "ok", "changed": false, "duration_s": 8.2, "timestamp": "2026-12-01T20:00:04.281231+00:00"}
+{"run_id": "2026-12-03T01:58Z_monthly", "source_id": "jobbank_alberta", "status": "ok", "changed": true, "duration_s": 0.3, "timestamp": "2026-12-03T01:58:52.243417+00:00"}
+{"run_id": "2026-12-03T01:58Z_monthly", "source_id": "jobbank_bc", "status": "ok", "changed": true, "duration_s": 0.3, "timestamp": "2026-12-03T01:58:52.243417+00:00"}

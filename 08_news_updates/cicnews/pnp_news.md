@@ -2,10 +2,10 @@
 access_level: internal
 article_count: 0
 chunk_strategy: standard
-content_hash: 53e6916e91365636
+content_hash: 19a3d48e0a242fce
 file_role: pnp_news
 lang: en
-last_updated: '2026-12-01'
+last_updated: '2026-12-04'
 priority_weight: 0.7
 program: CICNEWS
 retrieval_strategy: direct
@@ -17,7 +17,7 @@ version: '1.0'
 
 # CIC News — Provincial Nominees
 
-**Crawled:** 2026-12-01  
+**Crawled:** 2026-12-04  
 **Source:** https://www.cicnews.com/category/provincial-nominees/feed/
 
 ---

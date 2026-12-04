@@ -2,10 +2,10 @@
 access_level: internal
 article_count: 10
 chunk_strategy: standard
-content_hash: 56992db86e514cc2
+content_hash: 00d3248eb7e61c18
 file_role: express_entry_news
 lang: en
-last_updated: '2026-12-01'
+last_updated: '2026-12-04'
 priority_weight: 0.7
 program: CICNEWS
 retrieval_strategy: direct
@@ -17,7 +17,7 @@ version: '1.0'
 
 # CIC News — Express Entry
 
-**Crawled:** 2026-12-01  
+**Crawled:** 2026-12-04  
 **Source:** https://www.cicnews.com/category/express-entry/feed/
 
 ---

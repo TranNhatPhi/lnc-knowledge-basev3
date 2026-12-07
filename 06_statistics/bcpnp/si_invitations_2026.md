@@ -1,10 +1,10 @@
 ---
 access_level: chatbot
 chunk_strategy: structured
-content_hash: 5f79290b70fafa5e
+content_hash: f064d6496717ec12
 file_role: si_invitations_2026
 lang: en
-last_updated: '2026-11-23'
+last_updated: '2026-12-07'
 priority_weight: 1
 program: BCPNP
 province: BC
@@ -16,7 +16,14 @@ version: '1.0'
 ---
 
 ##  Skills Immigration invitations 
-**Date**: November 13, 2026. **ITA type**: [Care: Childcare](https://www.welcomebc.ca/immigrate-to-b-c/about-the-bc-provincial-nominee-program/about-the-bc-provincial-nominee-program#Selection_of_workers). **Selection factors**: Early childhood educators only *. **Minimum score**: 95. **Number of invitations**: 153.
+**Date**: December 3, 2026. **ITA type**: [Care: Childcare](https://www.welcomebc.ca/immigrate-to-b-c/about-the-bc-provincial-nominee-program/about-the-bc-provincial-nominee-program#Selection_of_workers). **Selection factors**: Early childhood educators only *. **Minimum score**: 90. **Number of invitations**: 165.
+Animal health technologists and veterinary technicians (NOC 32104) with valid professional designation  
+[Build: Construction Trades](https://www.welcomebc.ca/immigrate-to-b-c/about-the-bc-provincial-nominee-program/about-the-bc-provincial-nominee-program#Selection_of_workers)| All priority construction occupations *| 90| 147  
+November 26, 2026| [Innovate: High Economic Impact](https://www.welcomebc.ca/immigrate-to-b-c/about-the-bc-provincial-nominee-program/about-the-bc-provincial-nominee-program#Selection_of_workers)| Minimum wage of $48/hour and $98,000/year, and NOC 0, 1, 2, or 3| N/A| 365  
+[Innovate: High Economic Impact](https://www.welcomebc.ca/immigrate-to-b-c/about-the-bc-provincial-nominee-program/about-the-bc-provincial-nominee-program#Selection_of_workers)| Points| 128| 419  
+November 13, 2026| [Care: Childcare](https://www.welcomebc.ca/immigrate-to-b-c/about-the-bc-provincial-nominee-program/about-the-bc-provincial-nominee-program#Selection_of_workers)| Early childhood educators only *| 95| 153  
+[Care: Health](https://www.welcomebc.ca/immigrate-to-b-c/about-the-bc-provincial-nominee-program/about-the-bc-provincial-nominee-program#Selection_of_workers)| All priority health care occupations *| 72| 103  
+[Care: Veterinary Care](https://www.welcomebc.ca/immigrate-to-b-c/about-the-bc-provincial-nominee-program/about-the-bc-provincial-nominee-program#Selection_of_workers)| All priority veterinary care occupations | 100| <5  
 Animal health technologists and veterinary technicians (NOC 32104) with valid professional designation  
 [Build: Construction Trades](https://www.welcomebc.ca/immigrate-to-b-c/about-the-bc-provincial-nominee-program/about-the-bc-provincial-nominee-program#Selection_of_workers)| All priority construction occupations *| 94| 128  
 October 29, 2026| [Innovate: High Economic Impact](https://www.welcomebc.ca/immigrate-to-b-c/about-the-bc-provincial-nominee-program/about-the-bc-provincial-nominee-program#Selection_of_workers)| Minimum wage of $49/hour and $99,000/year, and NOC 0, 1, 2, or 3| N/A| 524  
@@ -92,16 +99,16 @@ Future high economic impact invitations to apply may be based on different facto
 **Please note** : Invitations to apply are issued to qualified registrations received before the date of the draw. 
 To see previous invitations to apply, please visit the [](https://www.welcomebc.ca/immigrate-to-b-c/about-the-bc-provincial-nominee-program/archives)[Archives](https://www.welcomebc.ca/immigrate-to-b-c/about-the-bc-provincial-nominee-program/archives#Invitations_to_apply) page.
 ### Skills Immigration registration pool
-The table below shows the break down of registrations by score range that are in the Skills Immigration registration pool as of November 3, 2026:
-Score range: 150+. Number of registrations: 2.
-Score range: 140 - 149. Number of registrations: 13.
-Score range: 130 - 139. Number of registrations: 104.
-Score range: 120 - 129. Number of registrations: 746.
-Score range: 110 - 119. Number of registrations: 1,085.
-Score range: 100 - 109. Number of registrations: 1,351.
-Score range: 90 - 99. Number of registrations: 1,435.
-Score range: 80 - 89. Number of registrations: 1,234.
-Score range: 70 - 79. Number of registrations: 693.
-Score range: 60 - 69. Number of registrations: 360.
-Score range: 0 - 59. Number of registrations: 212.
-Score range: **Total:**. Number of registrations: **7,235**.
+The table below shows the break down of registrations by score range that are in the Skills Immigration registration pool as of December 1, 2026:
+Score range: 150+. Number of registrations: 1.
+Score range: 140 - 149. Number of registrations: 11.
+Score range: 130 - 139. Number of registrations: 31.
+Score range: 120 - 129. Number of registrations: 658.
+Score range: 110 - 119. Number of registrations: 1,139.
+Score range: 100 - 109. Number of registrations: 1,326.
+Score range: 90 - 99. Number of registrations: 1,369.
+Score range: 80 - 89. Number of registrations: 1,241.
+Score range: 70 - 79. Number of registrations: 695.
+Score range: 60 - 69. Number of registrations: 354.
+Score range: 0 - 59. Number of registrations: 216.
+Score range: **Total:**. Number of registrations: **7,041**.

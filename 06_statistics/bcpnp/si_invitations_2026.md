@@ -1,10 +1,10 @@
 ---
 access_level: chatbot
 chunk_strategy: structured
-content_hash: 8f5edf56f7f38a19
+content_hash: 4cf901d2af05e7df
 file_role: si_invitations_2026
 lang: en
-last_updated: '2026-12-14'
+last_updated: '2026-12-21'
 priority_weight: 1
 program: BCPNP
 province: BC
@@ -16,8 +16,14 @@ version: '1.0'
 ---
 
 ##  Skills Immigration invitations 
-**Date**: December 10, 2026. **ITA type**: [Innovate: High Economic Impact](https://www.welcomebc.ca/immigrate-to-b-c/about-the-bc-provincial-nominee-program/about-the-bc-provincial-nominee-program#Selection_of_workers). **Selection factors**: Minimum wage of $47/hour and $92,000/year, and NOC 0, 1, 2, or 3. **Number of invitations**: 332.
-**Date**: December 3, 2026. **ITA type**: [Care: Childcare](https://www.welcomebc.ca/immigrate-to-b-c/about-the-bc-provincial-nominee-program/about-the-bc-provincial-nominee-program#Selection_of_workers). **Selection factors**: Early childhood educators only [*](#ita-note). **Minimum score**: 90. **Number of invitations**: 165.
+**Date**: December 17, 2026. **ITA type**: [Care: Childcare](https://www.welcomebc.ca/immigrate-to-b-c/about-the-bc-provincial-nominee-program/about-the-bc-provincial-nominee-program#Selection_of_workers). **Selection factors**: Early childhood educators only [*](#ita-note). **Minimum score**: 87. **Number of invitations**: 106.
+Animal health technologists and veterinary technicians (NOC 32104) with valid professional designation  
+[Build: Construction Trades](https://www.welcomebc.ca/immigrate-to-b-c/about-the-bc-provincial-nominee-program/about-the-bc-provincial-nominee-program#Selection_of_workers)| All priority construction occupations [*](#ita-note)| 87| 126  
+December 10, 2026| [Innovate: High Economic Impact](https://www.welcomebc.ca/immigrate-to-b-c/about-the-bc-provincial-nominee-program/about-the-bc-provincial-nominee-program#Selection_of_workers)| Minimum wage of $47/hour and $92,000/year, and NOC 0, 1, 2, or 3| N/A| 332  
+[Innovate: High Economic Impact](https://www.welcomebc.ca/immigrate-to-b-c/about-the-bc-provincial-nominee-program/about-the-bc-provincial-nominee-program#Selection_of_workers)| Points| 123| 395  
+December 3, 2026| [Care: Childcare](https://www.welcomebc.ca/immigrate-to-b-c/about-the-bc-provincial-nominee-program/about-the-bc-provincial-nominee-program#Selection_of_workers)| Early childhood educators only [*](#ita-note)| 90| 165  
+[Care: Health](https://www.welcomebc.ca/immigrate-to-b-c/about-the-bc-provincial-nominee-program/about-the-bc-provincial-nominee-program#Selection_of_workers)| All priority health care occupations [*](#ita-note)| 72| 46  
+[Care: Veterinary Care](https://www.welcomebc.ca/immigrate-to-b-c/about-the-bc-provincial-nominee-program/about-the-bc-provincial-nominee-program#Selection_of_workers)| All priority veterinary care occupations | 82| <5  
 Animal health technologists and veterinary technicians (NOC 32104) with valid professional designation  
 [Build: Construction Trades](https://www.welcomebc.ca/immigrate-to-b-c/about-the-bc-provincial-nominee-program/about-the-bc-provincial-nominee-program#Selection_of_workers)| All priority construction occupations [*](#ita-note)| 90| 147  
 November 26, 2026| [Innovate: High Economic Impact](https://www.welcomebc.ca/immigrate-to-b-c/about-the-bc-provincial-nominee-program/about-the-bc-provincial-nominee-program#Selection_of_workers)| Minimum wage of $48/hour and $98,000/year, and NOC 0, 1, 2, or 3| N/A| 365  

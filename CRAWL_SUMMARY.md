@@ -1,6 +1,6 @@
 # Tóm tắt dữ liệu crawl mới nhất
 
-**Cập nhật lúc:** 21/12/2026 lúc 15:11 chiều (giờ VN)  
+**Cập nhật lúc:** 28/12/2026 lúc 16:07 chiều (giờ VN)  
 **Loại cập nhật:** Weekly  
 **Kết quả:** 1 nguồn | ✅ 1 thành công | ❌ 0 thất bại
 

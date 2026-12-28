@@ -4,7 +4,7 @@ chunk_strategy: structured
 content_hash: 4cf901d2af05e7df
 file_role: si_invitations_2026
 lang: en
-last_updated: '2026-12-21'
+last_updated: '2026-12-28'
 priority_weight: 1
 program: BCPNP
 province: BC
